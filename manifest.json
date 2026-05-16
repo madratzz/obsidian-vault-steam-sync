@@ -1,0 +1,10 @@
+{
+  "id": "vault-steam-sync",
+  "name": "Vault Steam Sync",
+  "version": "0.4.2",
+  "minAppVersion": "1.5.0",
+  "description": "Syncs SteamGridDB posters, Steam store About text, local media, Steam metadata, and selectable Steam trailers for game notes.",
+  "author": "Vault Agent",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
